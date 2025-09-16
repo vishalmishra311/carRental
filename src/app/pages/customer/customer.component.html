@@ -1,0 +1,22 @@
+<div class="customer-container">
+  <h2 class="title">👥 Customers</h2>
+
+  <div *ngIf="customers.length > 0; else noData" class="card-grid">
+    <div *ngFor="let c of customers" class="customer-card">
+      <div class="card-header">
+        <h3>{{ c.customerName }}</h3>
+        <span class="customer-id">#{{ c.customerId }}</span>
+      </div>
+      <div class="card-body">
+        <p><i class="fa fa-city"></i> {{ c.customerCity }}</p>
+        <p><i class="fa fa-phone"></i> {{ c.mobileNo }}</p>
+        <p><i class="fa fa-envelope"></i> {{ c.email }}</p>
+      </div>
+      <button class="delete-btn" (click)="onDeleteCustomer(c.customerId)">Delete</button>
+    </div>
+  </div>
+
+  <ng-template #noData>
+    <p class="no-data">⚠️ No customers found.</p>
+  </ng-template>
+</div>

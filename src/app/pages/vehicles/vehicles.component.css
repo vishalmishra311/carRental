@@ -1,0 +1,114 @@
+/* Container with 2-column layout */
+.vehicle-crud-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 25px;
+  padding: 20px;
+}
+
+.vehicle-form,
+.vehicle-list {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+/* Form Styling */
+.vehicle-form h2,
+.vehicle-list h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  color: #222;
+  border-left: 4px solid #0077b6;
+  padding-left: 10px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  display: block;
+  color: #444;
+}
+.form-group input {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+.form-group input:focus {
+  border-color: #0077b6;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0,119,182,0.3);
+}
+
+.btn-save {
+  width: 100%;
+  padding: 10px;
+  background: #0077b6;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.btn-save:hover {
+  background: #023e8a;
+}
+
+/* Table Styling */
+.table-wrapper {
+  max-height: 500px;
+  overflow-y: auto;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  font-size: 14px;
+}
+th {
+  background: #f1f5f9;
+  color: #333;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.car-thumbnail {
+  width: 60px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+/* Buttons */
+.btn-edit, .btn-delete {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.btn-edit {
+  background: #ffc107;
+  color: #000;
+}
+.btn-edit:hover { background: #e0a800; }
+.btn-delete {
+  background: #e63946;
+  color: #fff;
+}
+.btn-delete:hover { background: #d62828; }

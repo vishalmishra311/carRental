@@ -1,0 +1,20 @@
+<div class="login-container">
+  <div class="login-box">
+    <h2 class="title">🚗 Car Rental Admin Login</h2>
+    
+    <!-- Login Hint -->
+    <p class="login-hint">For testing: <strong>Username:</strong> a | <strong>Password:</strong> a</p>
+    
+    <form (ngSubmit)="onlogin()">
+      <div class="input-group">
+        <input [(ngModel)]="loginObj.username" name="username" type="text" required />
+        <label>Username</label>
+      </div>
+      <div class="input-group">
+        <input [(ngModel)]="loginObj.password" name="password" type="password" required />
+        <label>Password</label>
+      </div>
+      <button class="login-btn" type="submit">Login</button>
+    </form>
+  </div>
+</div>
