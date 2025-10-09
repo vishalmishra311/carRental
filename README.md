@@ -1,59 +1,64 @@
-# CarRental
+🚗 Car Rental App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.14.
+A simple and user-friendly Car Rental Application where users can book vehicles, add/update vehicles, manage customer details, and perform CRUD operations using a free API.
 
-## Development server
+## 🎥 Watch Demo Video
 
-To start a local development server, run:
+👉 [Click here to watch the demo](https://drive.google.com/file/d/1b6-qnicVv3aRYxAmVovM-hhEWNaGrjV6/view?usp=sharing)
 
-```bash
+
+📌 Features
+
+🔐 Login Page — Secure user login to access dashboard.
+
+🚘 Vehicle Management
+
+Add new vehicles
+
+Update vehicle details
+
+Delete vehicles
+
+View all available vehicles
+
+🧾 Car Booking Form — Book vehicles with required customer information.
+
+👥 Customer Data Management — Store and view customer information.
+
+🌐 API Integration — All GET, POST, PUT, and DELETE operations are done using a free REST API.
+
+🛠️ Tech Stack
+
+Frontend: Angular / HTML / CSS / Angular
+
+Backend: Free Public API (Mock / JSON Server or other free APIs)
+
+
+
+
+
+
+How to Run the Project
+
+1-Clone the repository
+
+git clone link
+
+
+2-Navigate to the project directory
+
+cd car-rental-app
+
+
+3-Install dependencies
+
+npm install
+
+
+4-Run the app
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Open http://localhost:4200
+ to view in the browser.
