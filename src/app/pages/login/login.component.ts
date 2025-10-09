@@ -14,7 +14,7 @@ export class LoginComponent {
     password:''
   };
   router = inject(Router)
-  onlogin(){
+   public onlogin(){
     if (this.loginObj.username == 'a' && this.loginObj.password=='a'){
         this.router.navigateByUrl("/dashboard")
      }

@@ -9,12 +9,15 @@ import { Router, RouterLink, RouterOutlet } from '@angular/router';
 })
 export class LayoutComponent {
 
-  isMenuOpen = false;
-  router = inject(Router)
-  toggleMenu() {
+  public isMenuOpen = false;
+  public router = inject(Router)
+
+
+  public toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
   }
-  admin() {
+  
+  public admin() {
     this.router.navigateByUrl('/dashboard');
   }
 

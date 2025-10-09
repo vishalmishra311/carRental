@@ -11,8 +11,8 @@ import { CommonModule } from '@angular/common';
 })
 export class CustomerComponent implements OnInit  {
  http = inject(HttpClient)
- apiUrl = "https://freeapi.miniprojectideas.com/api/CarRentalApp/GetCustomers";
-  customers: Customer[] = [];
+public apiUrl = "/api/CarRentalApp/GetCustomers";
+public customers: Customer[] = [];
 
   ngOnInit(): void {
     this.http.get<any>(this.apiUrl).subscribe((res) => {
@@ -22,9 +22,9 @@ export class CustomerComponent implements OnInit  {
     });
 }
 
-onDeleteCustomer(id: number) {
+public onDeleteCustomer(id: number) {
   if(confirm("Are you sure you want to delete this customer?")) {
-    this.http.delete<APIResponse>("https://freeapi.miniprojectideas.com/api/CarRentalApp/DeletCustomerById?customerId=" + id)
+    this.http.delete<APIResponse>("/api/CarRentalApp/DeletCustomerById?customerId=" + id)
       .subscribe(res => {
         if(res.result){
           alert("Customer deleted successfully");
@@ -37,7 +37,7 @@ onDeleteCustomer(id: number) {
 
 }
 
-getAllCustomers() {
+public getAllCustomers() {
   this.http.get<any>("https://freeapi.miniprojectideas.com/api/CarRentalApp/GetCustomers")
     .subscribe(res => {
       if(res.result && res.data){

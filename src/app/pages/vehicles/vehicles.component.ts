@@ -22,7 +22,7 @@ export class VehiclesComponent implements OnInit{
     this.getAllCars()
   }
   getAllCars(){
-    this.http.get<APIResponse>('https://freeapi.miniprojectideas.com/api/CarRentalApp/GetCars').subscribe((res:APIResponse)=>{
+    this.http.get<APIResponse>('/api/CarRentalApp/GetCars').subscribe((res:APIResponse)=>{
       this.carList=res.data
       console.log(this.carList);
       
@@ -32,7 +32,7 @@ export class VehiclesComponent implements OnInit{
 
   onaSaveCar(){
     debugger
-    this.http.post<APIResponse>("https://freeapi.miniprojectideas.com/api/CarRentalApp/CreateNewCar",this.newCarobj).subscribe((res:APIResponse)=>{
+    this.http.post<APIResponse>("/api/CarRentalApp/CreateNewCar",this.newCarobj).subscribe((res:APIResponse)=>{
       debugger;
       if(res.result){
         alert("vehivle created successfully")
@@ -48,8 +48,8 @@ export class VehiclesComponent implements OnInit{
   }
 
   onUpdateCar(){
-    this.http.put<APIResponse>("https://freeapi.miniprojectideas.com/api/CarRentalApp/updateCar",this.newCarobj).subscribe((res:APIResponse)=>{
-      debugger;
+    this.http.put<APIResponse>("/api/CarRentalApp/updateCar",this.newCarobj).subscribe((res:APIResponse)=>{
+  
       if(res.result){
         alert("vehivle updated successfully")
         this.getAllCars();
@@ -61,8 +61,8 @@ export class VehiclesComponent implements OnInit{
   }
 
   onDelete(id:number){
-      this.http.delete<APIResponse>("https://freeapi.miniprojectideas.com/api/CarRentalApp/DeleteCarbyCarId?carid="+id).subscribe((res:APIResponse)=>{
-      debugger;
+      this.http.delete<APIResponse>("/api/CarRentalApp/DeleteCarbyCarId?carid="+id).subscribe((res:APIResponse)=>{
+    
       if(res.result){
         alert("vehicle Deleted successfully")
         this.getAllCars();

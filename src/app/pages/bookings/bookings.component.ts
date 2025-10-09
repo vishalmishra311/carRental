@@ -13,7 +13,7 @@ export class BookingsComponent {
 
   bookingForm: FormGroup;
   http =inject(HttpClient)
-   private apiUrl = 'https://freeapi.miniprojectideas.com/api/CarRentalApp/CreateNewBooking';
+   private apiUrl = '/api/CarRentalApp/CreateNewBooking';
 
   constructor(private fb: FormBuilder) {
     this.bookingForm = this.fb.group({
@@ -29,7 +29,7 @@ export class BookingsComponent {
     });
   }
 
-   onSubmit() {
+   public onSubmit() {
     const bookingData: Booking = this.bookingForm.value;
     this.http.post(this.apiUrl,bookingData).subscribe((res)=>{
       if (res){
